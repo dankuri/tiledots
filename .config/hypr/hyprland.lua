@@ -30,7 +30,7 @@ hl.monitor({
 local ipc = function(args) return "noctalia msg " .. args end
 
 local terminal = "ghostty"
-local file_manager = "dolphin"
+local file_manager = "luciole"
 local browser = "helium-browser"
 local menu = "vicinae toggle || " .. ipc("panel-toggle launcher")
 local emoji = "vicinae vicinae://launch/core/search-emojis || " .. ipc("panel-toggle launcher /emo")
@@ -46,7 +46,6 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("noctalia")
 	hl.exec_cmd("/usr/lib/pam_kwallet_init")
 	hl.exec_cmd("playerctld daemon")
-	hl.exec_cmd("dolphin --daemon")
 	hl.exec_cmd("kdeconnectd")
 	hl.exec_cmd("xembedsniproxy")
 	hl.exec_cmd("vicinae server")
